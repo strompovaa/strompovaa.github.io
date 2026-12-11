@@ -1032,3 +1032,8 @@ section .container {
 .credits a:hover {
   color: #fff;
 }
+
+/* Skills list (replaces percentage bars) */
+.skills-list { list-style: none; padding: 0; margin: 0; }
+.skills-list li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); line-height: 1.6; }
+.skills-list li strong { color: #18d26e; }
